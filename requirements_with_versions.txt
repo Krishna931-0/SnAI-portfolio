@@ -76,7 +76,7 @@ mechanize==0.4.10
 translate==3.8.0
 solara==1.56.0
 pywhatkit==5.4
-mutagen==1.47.0
+mutagen==1.48.1
 Unidecode==1.4.0
 Ball==0.2.9
 pynput==1.8.1
