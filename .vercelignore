@@ -1,0 +1,10 @@
+# Exclude Python dependency files so Vercel does not attempt pip install
+requirements.txt
+Pipfile
+*.py
+*.ipynb
+*.csv
+.circleci/
+.github/
+.pytest_cache/
+work/
