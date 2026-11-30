@@ -1,7 +1,20 @@
 {
   "version": 2,
   "cleanUrls": true,
-  "installCommand": "echo 'Static deployment - no dependencies needed'",
-  "buildCommand": "echo 'Static site ready'",
-  "outputDirectory": "."
+  "builds": [
+    {
+      "src": "index.html",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "portfolio.html",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ]
 }
